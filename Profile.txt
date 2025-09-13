@@ -5,3 +5,9 @@ Gender: Male
 Age: 20
 Birthday: 01/11/2005
 Contacts: 09558123456
+Birth of Place: Butuan City
+Religion: Roman Catholic
+Father's Name: Michael Palco
+Occupation: Driver
+Mother's Name: Editha Palco
+Occupation: House Wife 
