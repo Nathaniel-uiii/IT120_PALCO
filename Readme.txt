@@ -19,3 +19,11 @@ git branch Palco_B3
 git branch Palco_B4
 git branch
 git checkout Palco_B1
+
+(Branch 1)
+git status
+git add --all
+git status
+git commit -m "Add amends in Profile.txt update Readme.txt"
+git status
+git checkout Palco_B2
