@@ -1,0 +1,7 @@
+First Name: Nathaniel
+Middle Name: Galario
+Last Name: Palco
+Gender: Male
+Age: 20
+Birthday: 01/11/2005
+Contacts: 09558123456
